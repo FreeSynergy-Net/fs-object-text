@@ -9,8 +9,8 @@
 //! a header line `@@ <language tag>` followed by the content, sections sorted by tag (case-insensitive) and joined by one line break.
 //! A content line that starts with `@@ ` cannot be written and is refused.
 //!
-//! The kind takes the strict declaration (marking `Sensitive`, sight owner, AI ceiling none): prose is private until the container
-//! (the document, the comment) says otherwise; a change of any of the three is a change of the kind (the golden row in
+//! The kind takes the strict declaration (marking `Sensitive`, sight owner, AI ceiling none): prose is private; a container can only be stricter,
+//! a wider reader comes per record through the share and the door; a change of any of the three is a change of the kind (the golden row in
 //! `tests/declaration.rs`).
 //!
 //! Not here: layers (comments, suggestions: a later card), the markup, the language names (the words crate), the media type (the

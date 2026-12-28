@@ -2,7 +2,7 @@
 
 - [ ] 28.12. First push: the repo is created by the user; then `fs-ci repo-init` with the tool ref of that day (the workflow files are copies of the sister kind crate `fs-object-place` and name this repo; check the pin).
 - [ ] 28.12. Lock against the index: there is no `Cargo.lock` yet; make it from the index when `fs-object` 0.9.0 is indexed. Tests were NOT run locally (only `cargo check` is allowed): the first CI run is the first run of `tests/parse.rs` and `tests/declaration.rs`.
-- [ ] 28.12. Declaration card: strict floor (Sensitive, owner, AI none) as the document cut asks for the whole; loosening is the container's per-field choice, never the kind's. A change is a `VERSION` step.
+- [ ] 28.12. Declaration card: strict floor (Sensitive, owner, AI none) as the document cut asks for the whole; a container slot can only be stricter than the kind (a weaker or wider slot is refused by the contract); a wider reader comes per record through the share and the door. A change is a `VERSION` step.
 - [ ] 28.12. Card: LAYERS (comments and suggestions anchored at an offset) are not in this version; they come as a second owned list inside the text object or as their own kind, decided with the annotation card of the text words crate.
 - [ ] 28.12. Card: the language tag is checked for SHAPE only (RFC 5646); the words crate (`fs-core-object-text` `Locale`) knows the languages. A sheet field that wants only known languages checks there.
 - [ ] 28.12. Consumers move in the same wave, no wrapper: the `Text` placeholder of `fs-module-document` (block `text`), `fs-writers`.
