@@ -94,7 +94,8 @@ impl Text {
                     return Err(TextProblem::BadSection);
                 }
                 entries.push(Entry {
-                    tag: Some(tag.to_string()),
+                    // one case: "EN" and "en" are one language, so they are one value
+                    tag: Some(tag.to_ascii_lowercase()),
                     content: lines.join("\n"),
                 });
                 lines.clear();
@@ -116,18 +117,15 @@ impl Text {
         if entries.len() > MAX_LANGUAGES {
             return Err(TextProblem::TooManyLanguages);
         }
-        entries.sort_by_key(|e| e.tag.as_deref().map(str::to_ascii_lowercase));
-        let twice = entries.windows(2).any(|w| {
-            w[0].tag.as_deref().map(str::to_ascii_lowercase)
-                == w[1].tag.as_deref().map(str::to_ascii_lowercase)
-        });
+        entries.sort_by(|a, b| a.tag.cmp(&b.tag));
+        let twice = entries.windows(2).any(|w| w[0].tag == w[1].tag);
         if twice {
             return Err(TextProblem::BadLanguages);
         }
         Ok(Self { entries })
     }
 
-    /// The canonical text: the content of an untagged text, else the sections in the order of their tags. `parse` of it is this value.
+    /// The canonical text: the content of an untagged text, else the sections in the order of their tags (written in lower case). `parse` of it is this value.
     #[must_use]
     pub fn to_canonical(&self) -> String {
         match self.entries.as_slice() {

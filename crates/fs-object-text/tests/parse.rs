@@ -19,7 +19,7 @@ fn an_empty_text_is_an_empty_untagged_content() {
 fn several_languages_live_in_one_text_and_come_in_the_order_of_their_tags() {
     let t = Text::parse("@@ fr\nSalut\n@@ de\nHallo\n@@ en-GB\nHello").unwrap();
     let got: Vec<_> = t.languages().collect();
-    assert_eq!(got, [("de", "Hallo"), ("en-GB", "Hello"), ("fr", "Salut")]);
+    assert_eq!(got, [("de", "Hallo"), ("en-gb", "Hello"), ("fr", "Salut")]);
     assert_eq!(t.in_language("EN-gb"), Some("Hello"));
     assert_eq!(t.in_language("it"), None);
     assert_eq!(t.untagged(), None);
@@ -41,6 +41,14 @@ fn the_canonical_form_gives_the_same_value_back() {
     }
     let unsorted = Text::parse("@@ fr\nb\n@@ de\na").unwrap();
     assert_eq!(unsorted.to_canonical(), "@@ de\na\n@@ fr\nb");
+}
+
+#[test]
+fn a_tag_is_one_value_in_every_case() {
+    let upper = Text::parse("@@ EN\nHello\n@@ De-ch\nGruezi").unwrap();
+    let lower = Text::parse("@@ en\nHello\n@@ de-CH\nGruezi").unwrap();
+    assert_eq!(upper, lower);
+    assert_eq!(upper.to_canonical(), "@@ de-ch\nGruezi\n@@ en\nHello");
 }
 
 #[test]
