@@ -1,0 +1,10 @@
+# Open work – fs-object-text
+
+- [ ] 28.12. First push: the repo is created by the user; then `fs-ci repo-init` with the tool ref of that day (the workflow files are copies of the sister kind crate `fs-object-place` and name this repo; check the pin).
+- [ ] 28.12. Lock against the index: there is no `Cargo.lock` yet; make it from the index when `fs-object` 0.9.0 is indexed. Tests were NOT run locally (only `cargo check` is allowed): the first CI run is the first run of `tests/parse.rs` and `tests/declaration.rs`.
+- [ ] 28.12. Card for the advisors (A3 + A4, declaration): strict floor (Sensitive, owner, AI none) as the document cut asks for the whole (CUT-document-parts item 6); loosening is the container's per-field choice, never the kind's. A change is a `VERSION` step.
+- [ ] 28.12. Card: LAYERS (comments and suggestions anchored at an offset, A1 row 12011 annotation card) are not in this version; they come as a second owned list inside the text object or as their own kind, decided with the annotation card of `fs-core-object-text`.
+- [ ] 28.12. Card: the language tag is checked for SHAPE only (RFC 5646); the words crate (`fs-core-object-text` `Locale`) knows the languages. A sheet field that wants only known languages checks there.
+- [ ] 28.12. Consumers move in the same wave, no wrapper: the `Text` placeholder of `fs-module-document` (C3, block `text`), `fs-writers`.
+- [ ] 28.12. The wasm32 check; the line for this crate in the wasm crate list of the release tool; doors row: depends on `fs-object` only.
+- [ ] 28.12. Release 0.1.0 after the rows; the org repo (user) and the allowed-sources line are made by their owners.

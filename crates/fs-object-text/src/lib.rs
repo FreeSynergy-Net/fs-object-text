@@ -1,0 +1,25 @@
+//! Pattern: Value kind of the object contract – the text as a kind of object (`TextKind`), with its value type [`Text`] and its
+//! refusal [`TextProblem`].
+//!
+//! A text is the prose of one thing (a block of a document, a description): ONE language with no declared tag, or SEVERAL languages
+//! inside the same object (one entry per language tag, never one object per language). The inline markup (the CommonMark subset:
+//! emphasis, strong, code span, link) is part of the text and is not read here: a format reads it.
+//!
+//! The canonical text of a value: a text of one untagged entry is the content itself; every other text is a list of sections, each
+//! a header line `@@ <language tag>` followed by the content, sections sorted by tag (case-insensitive) and joined by one line break.
+//! A content line that starts with `@@ ` cannot be written and is refused.
+//!
+//! The kind takes the strict declaration (marking `Sensitive`, sight owner, AI ceiling none): prose is private until the container
+//! (the document, the comment) says otherwise; a change of any of the three is a change of the kind (the golden row in
+//! `tests/declaration.rs`).
+//!
+//! Not here: layers (comments, suggestions: a later card), the markup, the language names (the words crate), the media type (the
+//! container's field). The crate depends on `fs-object` only: no other FreeSynergy crate.
+
+mod kind;
+mod problem;
+mod text;
+
+pub use kind::TextKind;
+pub use problem::TextProblem;
+pub use text::{MAX_BYTES, MAX_LANGUAGES, Text};
