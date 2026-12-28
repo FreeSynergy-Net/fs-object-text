@@ -2,7 +2,7 @@
 //! refusal [`TextProblem`].
 //!
 //! A text is the prose of one thing (a block of a document, a description): ONE language with no declared tag, or SEVERAL languages
-//! inside the same object (one entry per language tag, never one object per language). The inline markup (the CommonMark subset:
+//! inside the same object (one entry per language tag, never one object per language). The inline markup (the `CommonMark` subset:
 //! emphasis, strong, code span, link) is part of the text and is not read here: a format reads it.
 //!
 //! The canonical text of a value: a text of one untagged entry is the content itself; every other text is a list of sections, each
