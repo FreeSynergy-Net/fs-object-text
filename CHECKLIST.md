@@ -11,3 +11,5 @@
 - [ ] 28.12. Renderer card: bidirectional and format characters pass (right for prose); a surface that shows a text next to trusted words must isolate it.
 - [ ] 28.12. Language tags are stored in lower case (`en-gb`); a surface that shows a tag in the usual case does it itself.
 - [ ] 28.12. AI card: the kind declares AI read; `declaration_of` of `fs-object` 0.9.0 still reports none for a masked kind (the golden row pins both). When the contract stops forcing none, the owner consent per record and the host's AI-read check must exist first. AI writes only its own marked records, never the owner's text.
+- [ ] 28.12. The `Translated` type of the words module and the `Text` value hold the same idea (one text in several languages): decide in one wave which stays, no two shapes side by side.
+- [ ] 28.12. Consumers of the words module switch in the same wave to `fs-object-text` with the feature `words`; the old words crate is deleted with no re-export.
