@@ -4,7 +4,7 @@ The text (the prose of one thing: a block of a document, a description) as a val
 
 One language with no tag, or several languages INSIDE the same object: one entry per language tag, never one object per language. The canonical text of several languages is a list of sections, each a header line `@@ <language tag>` and its content, in the order of the tags. The markup (the inline CommonMark subset) is part of the content and is read by a format, not here.
 
-The kind declares: marking `Sensitive`, sight owner, AI ceiling none (the strict floor: a container can only be stricter, never weaker or wider; a wider reader comes per record through the share and the door). A change of any of them is a change of the kind (the golden row in `tests/declaration.rs`). Limits: 1 MiB, 64 languages.
+The kind declares: marking `Sensitive`, sight owner, AI ceiling read, with the owner's consent per record and no consent by default (the strict floor: a container can only be stricter, never weaker or wider; a wider reader comes per record through the share and the door). A change of any of them is a change of the kind (the golden row in `tests/declaration.rs`). Limits: 1 MiB, 64 languages.
 
 Not here: layers (comments, suggestions), the markup, language names, the media type. The crate depends on `fs-object` only. It is a value kind, not a file format.
 

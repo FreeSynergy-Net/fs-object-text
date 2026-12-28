@@ -11,6 +11,9 @@ fn id() -> fs_object::ObjectId {
 
 #[test]
 fn the_golden_declaration_row_of_the_text_kind() {
+    // The kind declares Read (with the owner's consent per record); `declaration_of` of fs-object 0.9.0 still forces None for every
+    // masked kind, so both are pinned until the contract stops forcing it.
+    assert_eq!(TextKind::AI_CEILING, AiCeiling::Read);
     assert_eq!(
         declaration_of::<TextKind>(),
         Declaration::new(Marking::Sensitive, Sight::Owner, AiCeiling::None)

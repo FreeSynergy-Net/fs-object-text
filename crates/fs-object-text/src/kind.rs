@@ -15,7 +15,9 @@ impl Declared for TextKind {
     const VERSION: u32 = 1;
     const MARKING: Marking = Marking::Sensitive;
     const SIGHT: Sight = Sight::Owner;
-    const AI_CEILING: AiCeiling = AiCeiling::None;
+    // Read with the owner's consent per record (default: no consent). The contract still reports None for a masked kind until the
+    // owner consent and the host's AI-read check exist; AI writes only its own marked records, never the owner's text.
+    const AI_CEILING: AiCeiling = AiCeiling::Read;
 }
 
 impl Kind for TextKind {
