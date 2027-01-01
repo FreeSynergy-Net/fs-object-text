@@ -6,7 +6,7 @@ One language with no tag, or several languages INSIDE the same object: one entry
 
 The kind declares: marking `Sensitive`, sight owner, AI ceiling read, with the owner's consent per record and no consent by default (the strict floor: a container can only be stricter, never weaker or wider; a wider reader comes per record through the share and the door). A change of any of them is a change of the kind (the golden row in `tests/declaration.rs`). Limits: 1 MiB, 64 languages.
 
-The feature `words` adds the module `words` (language chain, live language, `Words`, `Said`, date names, week start); it needs the language tag crate and the registry crate.
+The feature `words` adds the module `words` (language chain, `Words`, `Said`, date names, week start); it needs the language tag crate only (the live language view is in its own crate of the languages module).
 
 Not here: layers (comments, suggestions), the markup, language names, the media type. The crate depends on `fs-object` only. It is a value kind, not a file format.
 

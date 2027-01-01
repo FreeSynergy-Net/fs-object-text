@@ -13,8 +13,8 @@
 //! a wider reader comes per record through the share and the door; a change of any of the three is a change of the kind (the golden row in
 //! `tests/declaration.rs`).
 //!
-//! The feature `words` adds the module [`words`]: the words of FreeSynergy (the language chain, the live language, `Words`, `Said`,
-//! the date names, the week start). It needs the language tag crate and the registry crate; without the feature the crate depends on
+//! The feature `words` adds the module [`words`]: the words of FreeSynergy (the language chain, `Words`, `Said`,
+//! the date names, the week start). It needs the language tag crate only (the live language view is in its own crate of the languages module); without the feature the crate depends on
 //! `fs-object` only.
 //!
 //! Not here: layers (comments, suggestions: a later card), the markup, the language names (the words crate), the media type (the

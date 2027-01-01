@@ -13,7 +13,6 @@ mod args;
 mod date_names;
 mod interface;
 mod language_chain;
-mod language_live;
 mod said;
 mod text_id;
 mod translated;
@@ -23,9 +22,6 @@ pub use args::{Args, Value};
 pub use date_names::{DateNames, Weekday, Width};
 pub use interface::Words;
 pub use language_chain::{chain, english, from_posix, wider};
-pub use language_live::{
-    Follower, LanguageChoice, LanguageOwner, LanguageWindow, RevisionNotHigher, Shown,
-};
 pub use said::Said;
 pub use text_id::TextId;
 pub use translated::{Bounded, MAX_TAGS, Refused, TEXT_MAX_BYTES, Told, Translated};

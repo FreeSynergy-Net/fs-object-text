@@ -14,10 +14,9 @@ categories = ["text-processing"]
 [dependencies]
 # The object contract: the kind implements `Kind`, the contract makes the object. The only FreeSynergy crate a value kind needs.
 fs-object = { version = "0.10.0", registry = "freesynergy" }
-# The module `words` (feature `words`): the language tag (the ONE BCP 47 parse, a value kind of the object contract) and the live view.
+# The module `words` (feature `words`): the language tag (the ONE BCP 47 parse, a value kind of the object contract). The live language view is not here (it needs fs-core-registry: it lives in its own crate of the languages module).
 fs-object-language-tag = { version = "0.1.0", registry = "freesynergy", optional = true }
-fs-core-registry = { version = "0.4.0", registry = "freesynergy", optional = true }
 
 [features]
 default = []
-words = ["dep:fs-object-language-tag", "dep:fs-core-registry"]
+words = ["dep:fs-object-language-tag"]

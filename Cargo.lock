@@ -59,12 +59,6 @@ source = "sparse+https://raw.githubusercontent.com/FreeSynergy-Net/Repository/ma
 checksum = "628189526e8adb6be1f9bb05376d7df9224056e7ac1c6e70ba7dc2a04533f9cd"
 
 [[package]]
-name = "fs-core-registry"
-version = "0.4.0"
-source = "sparse+https://raw.githubusercontent.com/FreeSynergy-Net/Repository/main/crates/"
-checksum = "0241c1b9b5470a8b550d880e5ebe55b28fd11f81d16049c1529364f7d545fe95"
-
-[[package]]
 name = "fs-core-time"
 version = "0.4.0"
 source = "sparse+https://raw.githubusercontent.com/FreeSynergy-Net/Repository/main/crates/"
@@ -108,7 +102,6 @@ dependencies = [
 name = "fs-object-text"
 version = "0.1.0"
 dependencies = [
- "fs-core-registry",
  "fs-object",
  "fs-object-language-tag",
 ]
