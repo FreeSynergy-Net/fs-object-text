@@ -17,7 +17,7 @@ mod said;
 mod text_id;
 mod translated;
 mod week_start;
-mod words;
+mod interface;
 
 pub use args::{Args, Value};
 pub use date_names::{DateNames, Weekday, Width};
@@ -29,4 +29,4 @@ pub use said::Said;
 pub use text_id::TextId;
 pub use translated::{Bounded, MAX_TAGS, Refused, TEXT_MAX_BYTES, Told, Translated};
 pub use week_start::{WEEK_START_CHOICES, with_week_start};
-pub use words::Words;
+pub use interface::Words;
